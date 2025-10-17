@@ -1,0 +1,222 @@
+.teacher-report-container {
+  max-width: 100%;
+  padding: 20px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.teacher-report-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.teacher-report-container h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 2px;
+}
+
+.report-controls {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.teacher-selector label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #555;
+}
+
+.teacher-selector select {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-generate, .btn-email {
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  color: white;
+  flex: 1;
+}
+
+.btn-generate {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.btn-email {
+  background: linear-gradient(135deg, #48bb78, #38a169);
+}
+
+.btn-generate:disabled, .btn-email:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.loading-state {
+  text-align: center;
+  padding: 60px;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid rgba(102, 126, 234, 0.2);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.report-content {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.report-header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.performance-overview {
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.performance-circle {
+  width: 200px;
+  height: 200px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.metric-card {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.metric-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.feedback-distribution, .sentiment-distribution, .ai-insights {
+  padding: 40px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dist-item {
+  display: grid;
+  grid-template-columns: 150px 1fr 60px;
+  gap: 15px;
+  margin: 15px 0;
+  align-items: center;
+}
+
+.dist-bar-container {
+  height: 30px;
+  background: #f0f0f0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.dist-bar {
+  height: 100%;
+  transition: width 0.8s ease;
+}
+
+.dist-bar.mcq { background: linear-gradient(90deg, #667eea, #764ba2); }
+.dist-bar.text { background: linear-gradient(90deg, #48bb78, #38a169); }
+.dist-bar.voice { background: linear-gradient(90deg, #ed64a6, #d53f8c); }
+
+.sentiment-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sentiment-item {
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.sentiment-item.positive { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); }
+.sentiment-item.neutral { background: linear-gradient(135deg, #fff8dc, #fffacd); }
+.sentiment-item.negative { background: linear-gradient(135deg, #ffebee, #ffcdd2); }
+
+.insights-content {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.insights-content pre {
+  font-family: inherit;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.8;
+}

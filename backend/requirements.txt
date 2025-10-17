@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+psycopg2-binary
+google-generativeai
+nltk
+textblob
+SpeechRecognition
+pydub
+APScheduler
+python-dotenv
+werkzeug
+requests
